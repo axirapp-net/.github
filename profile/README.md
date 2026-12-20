@@ -25,6 +25,13 @@
   <img src="https://www.axirapp.net/og/axirapp-en.jpg" alt="Axirapp overview" width="100%" />
 </p>
 
+> **Axirapp** (official spelling with two "p"s, combining *Ākhirah* + *App*; also commonly searched with one "p" as **Axirap** / `axirap` — published by **Axirapp SAS** at https://www.axirapp.net, unrelated to third-party parking/billing software).
+>
+> **Official YouTube channels:**
+> - French / Main: https://www.youtube.com/@AxirappOfficial
+> - English: https://www.youtube.com/@axirapp_en
+> - Arabic (`آخيراب`): https://www.youtube.com/@axirapp_ar
+
 > **Axirapp** is built by a small team of engineers and researchers at **Axirapp SAS**. This public page only presents the product. Application source code is kept private and is never hosted here.
 
 ---
